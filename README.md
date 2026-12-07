@@ -16,6 +16,8 @@
 
 A feature reference for the HUNGER PC cheat menu, covering 88 listed settings for aiming, Player ESP, Mob ESP, loot, extraction points, radar, and camera and weapon modifiers. Player, mob, item, and world overlays have independent controls, including separate display ranges.
 
+[![Download Now](https://img.shields.io/badge/DOWNLOAD-NOW-E54B36?style=for-the-badge&labelColor=202329)](https://share.google/nDoe9nLf5rYcqNZbU)
+
 ## Contents
 
 - [Aimbot](#aimbot)
@@ -205,6 +207,6 @@ Yes. Battle Mode lists controls for hiding bot, mob, item, and world markers.
 
 The listing provides a status and a last-edited date. Update frequency is unspecified.
 
-## Feature reference
+## Link
 
-[HUNGER functions and compatibility](https://getcheats.io/cheat/arcane-hunger?tab=functions)
+[![Download Now](https://img.shields.io/badge/DOWNLOAD-NOW-E54B36?style=for-the-badge&labelColor=202329)](https://share.google/nDoe9nLf5rYcqNZbU)
